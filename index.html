@@ -864,8 +864,8 @@
        ===================================================================== -->
   <div id="loginView" class="login-wrapper">
     <div class="login-card">
-      <img id="loginSchoolLogo" src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png" alt="Logo Madrasah" class="login-logo">
-      <div id="loginSchoolName" class="login-title">CBT PRO NUSANTARA</div>
+      <img id="loginSchoolLogo" src="https://res.cloudinary.com/ex5r7t4h/image/upload/f_auto,q_auto/Logo_Yayasan_Baru" alt="Logo Madrasah" class="login-logo">
+      <div id="loginSchoolName" class="login-title">CBT NURUL IMAN</div>
       <div id="loginSubtitle" class="login-subtitle">Sistem Ujian Berbasis Komputer Terintegrasi</div>
 
       <form id="loginForm" onsubmit="handleLoginSubmit(event)">
@@ -897,7 +897,7 @@
       <div class="sidebar-brand">
         <img id="sidebarLogo" src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png" alt="Logo">
         <div class="sidebar-brand-text">
-          <h2 id="sidebarSchoolName">CBT PRO</h2>
+          <h2 id="sidebarSchoolName">CBT NURUL IMAN</h2>
           <span id="sidebarAcademicYear">TP 2026/2027 - Ganjil</span>
         </div>
       </div>
@@ -959,7 +959,7 @@
 
       <div class="sidebar-footer">
         <button class="btn btn-danger btn-block" onclick="handleLogout()">
-          <i class="fa-solid fa-power-off"></i> Keluar Sesi
+          <i class="fa-solid fa-power-off"></i> Keluar
         </button>
       </div>
     </aside>
@@ -1103,7 +1103,7 @@
                 </div>
                 <div class="form-group">
                   <label>Kota / Kabupaten (Untuk Tanggal Tanda Tangan Surat)</label>
-                  <input type="text" id="setSchoolCity" class="form-control" placeholder="Contoh: Tanjung Jabung Timur">
+                  <input type="text" id="setSchoolCity" class="form-control" placeholder="Contoh: Bangka Selatan">
                 </div>
               </div>
               <div class="form-grid" style="background:#f8fafc; padding:12px; border-radius:8px; border:1px solid var(--border); margin-bottom:15px;">
@@ -1567,7 +1567,7 @@
                 <i class="fa-solid fa-file-excel"></i> Ekspor Hasil ke Excel
               </button>
               <label style="display:inline-flex; align-items:center; gap:6px; font-size:12.5px; font-weight:600; cursor:pointer; background:#fff; padding:6px 10px; border:1px solid var(--border); border-radius:8px;">
-                <input type="checkbox" id="chkRepSignPrincipal" checked onchange="toggleReportSignatures()"> TTD Kepsek
+                <input type="checkbox" id="chkRepSignPrincipal" checked onchange="toggleReportSignatures()"> TTD Kamad
               </label>
               <button class="btn btn-outline" onclick="window.print()">
                 <i class="fa-solid fa-print"></i> Cetak Laporan / PDF
@@ -1670,7 +1670,7 @@
                 <i class="fa-solid fa-file-excel"></i> Ekspor Analisis ke Excel
               </button>
               <label style="display:inline-flex; align-items:center; gap:6px; font-size:12.5px; font-weight:600; cursor:pointer; background:#fff; padding:6px 10px; border:1px solid var(--border); border-radius:8px;">
-                <input type="checkbox" id="chkAnlSignPrincipal" checked onchange="toggleReportSignatures()"> TTD Kepsek
+                <input type="checkbox" id="chkAnlSignPrincipal" checked onchange="toggleReportSignatures()"> TTD Kamd
               </label>
               <button class="btn btn-outline" onclick="window.print()">
                 <i class="fa-solid fa-print"></i> Cetak Laporan Analisis
@@ -1988,7 +1988,7 @@
       <div style="display:flex; align-items:center; gap:12px;">
         <img id="studentTopLogo" src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png" alt="Logo" style="width:38px; height:38px; border-radius:8px; background:#fff; padding:3px;">
         <div>
-          <div id="studentTopSchool" style="font-weight:800; font-size:15px;">CBT PRO Madrasah</div>
+          <div id="studentTopSchool" style="font-weight:800; font-size:15px;">CBT Madrasah</div>
           <div id="studentTopSub" style="font-size:11.5px; color:#93c5fd;">Portal Peserta Ujian</div>
         </div>
       </div>
@@ -2347,7 +2347,7 @@
     /* --- GENERATOR TEMPLATE WORD (.DOCX) CLIENT-SIDE (JSZIP) --- */
     async function generateOfficialWordTemplateClient() {
       const lines = [
-        'TEMPLATE RESMI IMPOR SOAL CBT PRO (MENDUKUNG GAMBAR & MATH EQUATION)',
+        'TEMPLATE RESMI IMPOR SOAL CBT (MENDUKUNG GAMBAR & MATH EQUATION)',
         'Petunjuk Penggunaan:',
         '1. Pisahkan setiap nomor soal dengan penanda [SOAL].',
         '2. Sisipkan gambar langsung di bawah baris soal atau opsi jawaban.',
@@ -2671,7 +2671,7 @@
     function applySchoolBranding() {
       const s = STATE.settings || {};
       const name = s.SCHOOL_NAME || 'MIS NURUL IMAN';
-      const logo = s.SCHOOL_LOGO || 'https://cdn-icons-png.flaticon.com/512/3135/3135755.png';
+      const logo = s.SCHOOL_LOGO || 'https://res.cloudinary.com/ex5r7t4h/image/upload/f_auto,q_auto/Logo_Yayasan_Baru';
       const tp = 'TP ' + (s.ACADEMIC_YEAR || '2026/2027') + ' - ' + (s.SEMESTER || 'Ganjil');
 
       document.getElementById('loginSchoolLogo').src = logo;
@@ -2916,7 +2916,7 @@
       if (attCls) attCls.innerHTML = clsFilter.innerHTML;
     }
 
-    /* ================= PENGATURAN IDENTITAS Madrasah ================= */
+    /* ================= PENGATURAN IDENTITAS MADRASAH ================= */
     async function handleSaveSchoolSettings(e) {
       e.preventDefault();
       const payload = {
